@@ -65,4 +65,4 @@ Para executar o HumorIA, siga as etapas abaixo:
 
 * **`/Codigo`** — páginas, scripts e estilização da aplicação.
 * **`/Divulgacao`** — Apresentação em slides do projeto.
-* **`/Documentacao`** — Contexto
+* **`/Documentacao`** — Contexto e escopo da proposta.
