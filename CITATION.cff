@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: Please cite this software using these metadata.
 title: "HUMORIA: app de bem-estar focado no apoio ao autoconhecimento"
-abstract: "[Descrição completa do projeto, até 500 caracteres. Descreva o objetivo, a solução proposta, as tecnologias utilizadas e os principais resultados.]"
+abstract: "O HumorIA ajuda pessoas a identificar e nomear o que sentem. O usuário relata o dia por texto, voz ou uma pergunta sobre uma imagem e recebe emoções com definição, uma leitura do sentimento e uma sugestão de bem-estar. Usa HTML, CSS e JavaScript, Google Gemini (texto), Azure Speech (voz) e Azure Vision (imagem)."
 authors:
   - family-names: Rodrigues Lima
     given-names: Murilo
