@@ -1,59 +1,67 @@
-# [SIGLA/Nome do projeto] - [Descrição curta do projeto, até 80 caracteres]
-
-Template para Trabalhos Interdisciplinares (TI) do curso de Engenharia de Computação. Este repositório deve ser clonado e preenchido conforme as orientações de cada disciplina.
-
-> **Orientação importante:** preencha corretamente o arquivo `CITATION.cff`.
-> O campo `title` deve seguir o mesmo título usado neste README:
-> `"[SIGLA/Nome] - Descrição curta do projeto (até 80 caracteres)"`.
-> Adicione ou remova autores conforme a composição da equipe.
+# HUMORIA: app de bem-estar focado no apoio ao autoconhecimento
 
 ## Informações gerais
 
-* **Disciplina:** [Ex.: TI I, TI II, TI III]
-* **Ano/Semestre:** [Ex.: 2026/1, 2026/2]
+* **Disciplina:** Trabalho Interdisciplinar II: Sistemas Inteligentes
+* **Ano/Semestre:** 2026/2
 
 ## Alunos integrantes da equipe
 
-* [Nome completo do aluno 1]
-* [Nome completo do aluno 2]
-* [Adicione ou remova integrantes conforme a equipe]
+* Murilo César Rodrigues Lima
 
 ## Professores responsáveis
 
-* [Nome completo do professor 1]
-* [Nome completo do professor 2]
+* Sandro Jerônimo de Almeida
 
 ## Resumo
 
-[Escreva um ou dois parágrafos resumindo o objetivo do seu projeto.]
+O humoria é um aplicativo de bem-estar que permite ao
+usuário registrar como está se sentindo, por texto livre ou
+por perguntas guiadas, e receber uma leitura objetiva do seu
+sentimento e uma sugestão prática de bem-estar
+personalizada.
 
 ## Problema
 
-[Descreva o problema investigado ou resolvido pelo projeto. Explique a necessidade, oportunidade ou desafio identificado.]
+O objetivo é reduzir a barreira de acesso ao
+autoconhecimento emocional no dia a dia, funcionando como
+apoio complementar, não substituindo o acompanhamento
+psicológico ou psiquiátrico profissional.
 
 ## Solução proposta
 
-[Explique a solução proposta. Informe se o projeto é um sistema embarcado, dispositivo, circuito, aplicação, plataforma, algoritmo, modelo ou uma combinação de hardware e software.]
+A proposta é uma aplicação capaz de ajudar os usuários na busca por autoconhecimento emocional.
 
 ## Arquitetura da solução
 
-[Descreva os principais componentes da solução e como eles se integram: hardware (sensores, atuadores, microcontroladores, alimentação), firmware, software, banco de dados, APIs, serviços externos, algoritmos ou módulos. Inclua um diagrama de blocos, quando aplicável.]
+Páginas em HTML, código escrito em JavaScript e estilização visual em CSS.
 
 ## Tecnologias utilizadas
 
-* **Hardware:** [Ex.: ESP32, Arduino, Raspberry Pi, sensores, módulos de comunicação. Deixe em branco se não houver.]
-* **Linguagens:** [Ex.: C, C++, Python, JavaScript]
-* **Frameworks/Bibliotecas:** [Ex.: FreeRTOS, PlatformIO, React, Node.js, Flask]
-* **Ferramentas:** [Ex.: Git, KiCad, Proteus, Wokwi, Docker, VS Code]
+* **Linguagens:** Java Script, HTML e CSS
+* **Ferramentas:** Geração de texto (LLM) por meio da API do Google Gemini, Microsoft Azure Vision e Microsoft Azure Speech
 
 ## Instruções de utilização
 
-[Assim que a primeira versão do sistema estiver disponível, complemente esta seção com as instruções de utilização. Se aplicável, organize em subtítulos: **Montagem** do hardware, **Gravação do firmware**, **Instalação e execução do software**, **Testes**.]
+Para executar o HumorIA, siga as etapas abaixo:
+
+1. Clone ou baixe este repositório para o computador.
+2. Certifique-se de que os arquivos HTML, o arquivo `script.js` e a pasta `imagens/` estejam organizados conforme a estrutura do projeto.
+3. Abra a aplicação por meio de um servidor local, como a extensão Live Server do Visual Studio Code.
+4. Na interface da aplicação, insira as credenciais dos serviços que serão utilizados:
+   - **Gemini:** chave de API.
+   - **Azure Speech:** chave de acesso e região.
+   - **Azure Vision:** chave de acesso e endpoint.
+5. Após preencher as informações necessárias, utilize as funcionalidades disponíveis na aplicação.
+
+**Observações:**
+- As credenciais devem corresponder aos respectivos recursos criados nos serviços externos.
+- O funcionamento das funcionalidades dependentes desses serviços exige conexão com a internet.
+- Para utilizar o reconhecimento de fala, é necessário permitir o acesso do navegador ao microfone.
+- A funcionalidade de análise de fotografias utiliza tanto o Azure Vision quanto o Gemini, portanto, ambos precisam estar configurados para seu funcionamento completo.
+
 
 ## Estrutura do repositório
 
-* **`/Codigo`** — Firmware, aplicações, scripts, simulações, testes e demais arquivos necessários para executar ou reproduzir a solução. Organize esta pasta conforme as exigências da disciplina e a natureza do projeto.
-* **`/Hardware`** — Esquemáticos, PCBs, lista de materiais (BOM), datasheets e mecânica. *(Apague esta pasta se o projeto não envolver hardware.)*
-* **`/Documentacao`** — Relatórios, requisitos, arquitetura, testes e documentação técnica.
-* **`/Artefatos`** — Atas, canvas, diagramas, protótipos, especificações e demais artefatos produzidos.
-* **`/Divulgacao`** — Apresentações, vídeos, fotos e materiais de divulgação.
+* **`/Codigo`** — páginas, scripts e estilização da aplicação.
+* **`/Divulgacao`** — Apresentação em slides do projeto.
