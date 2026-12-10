@@ -1,5 +1,7 @@
 # HUMORIA: app de bem-estar focado no apoio ao autoconhecimento
 
+Link do MVP publicado: https://murilocrlima7.github.io/HUMORIA/index.html
+
 ## Informações gerais
 
 * **Disciplina:** Trabalho Interdisciplinar II: Sistemas Inteligentes
